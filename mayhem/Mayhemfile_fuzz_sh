@@ -1,0 +1,7 @@
+project: savantenvs/DirectXMath
+target: fuzz-sh
+
+cmds:
+  - cmd: /mayhem/out/fuzz_sh
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,7 @@
+project: savantenvs/DirectXMath
+target: fuzz-half-stream
+
+cmds:
+  - cmd: /mayhem/out/fuzz_half_stream
+    libfuzzer: true
+    timeout: 5

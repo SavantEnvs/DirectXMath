@@ -1,0 +1,7 @@
+project: savantenvs/DirectXMath
+target: fuzz-transform-stream
+
+cmds:
+  - cmd: /mayhem/out/fuzz_transform_stream
+    libfuzzer: true
+    timeout: 5

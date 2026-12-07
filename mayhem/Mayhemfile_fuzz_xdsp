@@ -1,0 +1,7 @@
+project: savantenvs/DirectXMath
+target: fuzz-xdsp
+
+cmds:
+  - cmd: /mayhem/out/fuzz_xdsp
+    libfuzzer: true
+    timeout: 5

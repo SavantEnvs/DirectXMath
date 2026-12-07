@@ -1,0 +1,7 @@
+project: savantenvs/DirectXMath
+target: fuzz-collision
+
+cmds:
+  - cmd: /mayhem/out/fuzz_collision
+    libfuzzer: true
+    timeout: 5

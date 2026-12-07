@@ -1,0 +1,7 @@
+project: savantenvs/DirectXMath
+target: fuzz-packed-vector
+
+cmds:
+  - cmd: /mayhem/out/fuzz_packed_vector
+    libfuzzer: true
+    timeout: 5
